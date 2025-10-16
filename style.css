@@ -1,0 +1,178 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Canvas */
+#rastro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 3rem;
+    background: rgba(163, 185, 215, 0.1);
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #a3b9d7;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #ddd;
+}
+
+/* SEÇÕES */
+section {
+    padding: 3rem 10%;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* BIO */
+#bio {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.foto {
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(163,185,215,0.5);
+}
+
+/* LIVRO */
+#livro {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.foto-livro {
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(163,185,215,0.5);
+}
+
+/* OUTRAS OBRAS */
+#outras-obras h2 {
+    color: #a3b9d7;
+    margin-bottom: 1.5rem;
+}
+
+.cards {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(163,185,215,0.1);
+    padding: 1.5rem;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 200px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #a3b9d7;
+}
+
+/* LINHA DO TEMPO */
+#linha-do-tempo h2 {
+    color: #a3b9d7;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.evento {
+    background: rgba(163,185,215,0.1);
+    padding: 1rem;
+    border-left: 4px solid #a3b9d7;
+    animation: fadeInUp 1s ease;
+}
+
+.evento .ano {
+    font-weight: bold;
+    color: #a3b9d7;
+}
+
+.evento p {
+    margin-top: 0.5rem;
+    line-height: 1.7;
+    text-align: justify;
+    font-size: 1rem;
+}
+
+/* LEGADO */
+#legado {
+    text-align: center;
+}
+
+#legado h2 {
+    color: #a3b9d7;
+    margin-bottom: 1rem;
+}
+
+/* BOTÕES */
+.botao {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background: #a3b9d7;
+    color: #000;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 15px #a3b9d7;
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(163, 185, 215, 0.1);
+    color: #aaa;
+}
+
